@@ -49,6 +49,11 @@ class ScriptService extends GetxService {
     await wsService.send(name, 'get_state');
   }
 
+  /// Requests an immediate scheduler snapshot from the OAS backend.
+  Future<void> refreshSchedule(String name) async {
+    await wsService.send(name, 'get_schedule');
+  }
+
   void wsListener(dynamic message, String name) {
     if (message is! String) {
       printError(info: 'Websocket push data is not of type string and map');

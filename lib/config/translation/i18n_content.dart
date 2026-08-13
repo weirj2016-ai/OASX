@@ -28,6 +28,10 @@ class I18n {
   static const String pending = 'Pendings';
   static const String waiting = 'Waitings';
   static const String task_setting = 'Task Setting';
+  static const String quick_run = 'Run now';
+  static const String quick_wait = 'Wait now';
+  static const String quick_schedule_success = 'Quick schedule success';
+  static const String quick_schedule_failed = 'Quick schedule failed';
   static const String log = 'Log';
   static const String clear_log = 'Clear Log';
   static const String login = 'Login';

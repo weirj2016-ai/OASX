@@ -18,6 +18,10 @@ final Map<String, String> _us_ui = {
   I18n.en_us: 'English',
   I18n.project_statement: 'Open Source Software',
   I18n.task_setting: 'Settings',
+  I18n.quick_run: 'Run now',
+  I18n.quick_wait: 'Wait now',
+  I18n.quick_schedule_success: 'Schedule updated',
+  I18n.quick_schedule_failed: 'Schedule update failed',
   I18n.notify_test_help:
       'Please refer to the documentation [Message Push] to fill in the relevant configuration',
   I18n.root_path_server_help:
